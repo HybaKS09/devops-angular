@@ -9,5 +9,5 @@ import { RouterOutlet } from '@angular/router';
 })
 export class AppComponent {
   title = 'demo';
-  message: string = 'Test erreur lint';
+  message = 'Test erreur lint';
 }
